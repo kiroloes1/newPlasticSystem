@@ -62,6 +62,7 @@ exports.createReturnDelivery = async (req, res) => {
 
         const returnDelivery = await ReturnDelivery.create([{
             delveryNumber:deliveryNumber,
+            deliveryDate,
             supplier,
             receivedBy: adminId,
             items,
@@ -164,6 +165,7 @@ exports.updateReturnDelivery = async (req, res) => {
             {
                 items,
                 notes,
+                deliveryDate,
                 totalAmount: newTotal
             },
             { new: true, session }

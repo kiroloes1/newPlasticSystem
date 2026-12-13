@@ -591,6 +591,11 @@ exports.editPaymentHistory = async (req, res) => {
         paymentMethod: "cash",
 
         note: payment.note,
+          items: [{
+    title: `عملية مع المورد ${supplier.name}`,
+    category: "supplier",
+    amount: payment.amount
+  }],
 
         date: payment.date
 

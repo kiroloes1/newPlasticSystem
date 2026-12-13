@@ -5,6 +5,7 @@ const TransactionSchema = new mongoose.Schema({
         type: mongoose.Schema.Types.ObjectId,
         ref: 'MoneyBox',
         // required: true
+        
     },
 
     type: {
